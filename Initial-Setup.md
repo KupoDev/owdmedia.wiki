@@ -19,3 +19,7 @@ On windows CMD or powershell on a familiar directory run
 **Install project dependencies**  
 On windows CMD or powershell `cd owdmedia` this shall move to the root of the project  
 To install project dependencies run `npm install`
+
+## Add Carousel images
+Due to Git-hub limitations this must be done manually.  
+Once the project is cloned go to src/assets/ and create a folder named `carrousel` and dump all images that require to be displayed when loading a carousel 
