@@ -20,6 +20,26 @@ In this directory you will find the mayor components grouped up.
 ## src/assets
 see Asset management for more information
 ## src/app/carousel
+Carousel component is divided in to 4 Files
+* carousel.component.css --> If a specific CSS class or logic needs to be implemented ONLY for the carousel
+* carouse.component.html --> This is the HTML file of the carousel any physical changes to the carousel can be made here
+* carousel.component.spec.ts --> This is a file for running test (Ignore this file)
+* carousel.component.ts --> Typescript file where business logic can be implemented requires typescript not javascript
 ## src/app/collections
+Carousel component is divided in to 4 Files
+* collection.component.css --> If a specific CSS class or logic needs to be implemented ONLY for the collection galleries
+* collection.component.html --> This is the HTML file of the collection galleries any physical changes to the galleries can be made here
+* collection.component.spec.ts --> This is a file for running test (Ignore this file)
+* collection.component.ts --> Typescript file where business logic can be implemented requires typescript not javascript
 ## src/app/home
+Homecomponent is divided in to 4 Files
+* home.component.css --> If a specific CSS class or logic needs to be implemented ONLY for home screen
+* home.component.html --> This is the HTML file of the home screen any physical changes to the home component can be made here
+* home.component.spec.ts --> This is a file for running test (Ignore this file)
+* home.component.ts --> Typescript file where business logic can be implemented requires typescript not javascript
 ## src/app/year
+Year gallery component is divided in to 4 Files
+* year.component.css --> If a specific CSS class or logic needs to be implemented ONLY for year galleries
+* year.component.html --> This is the HTML file of the year galleries any physical changes to the galleries can be made here
+* year.component.spec.ts --> This is a file for running test (Ignore this file)
+* year.component.ts --> Typescript file where business logic can be implemented requires typescript not javascript
